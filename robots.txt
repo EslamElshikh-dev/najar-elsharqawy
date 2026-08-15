@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://alsharqawi-carpentry.tawodco-5691.chatgpt.site/sitemap.xml
+Sitemap: https://najar-elsharqawy.vercel.app/sitemap.xml
 
