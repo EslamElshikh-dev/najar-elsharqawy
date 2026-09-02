@@ -31,4 +31,4 @@ python3 -m http.server 8080
 - العنوان: حي الندى، الرياض 13317، المملكة العربية السعودية
 - نطاق الخدمة: مدينة الرياض
 
-Developed by Eslam Elshikh
+Designed & developed by Eslam Elshikh
